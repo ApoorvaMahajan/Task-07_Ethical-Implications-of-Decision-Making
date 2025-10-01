@@ -34,7 +34,7 @@ F## Data Sources
 - Program resource reallocation
 
 ## Reproduction Instructions
-1. Request data files from abc@abc.com
+1. Request data files from amahaj05@syr.edu
 2. Install required packages: `pip install -r requirements.txt`
 3. Run analysis: `python statistical_analysis.py`
 4. Generate visualizations: `python generate_visualizations.py`
